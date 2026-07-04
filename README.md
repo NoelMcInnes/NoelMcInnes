@@ -1,9 +1,9 @@
-<h1>Hi, I'm Noel, an <a href="https://linkedin.com/in/Josh">IT Professional</a>!</h1>
+<h1>Hi, I'm Noel, an <a href="https://www.linkedin.com/in/noel-mcinnes-a5278654/">IT Professional</a>!</h1>
 
 <h2>Information Technology Projects:</h2>
 
 - <b>Microsoft Azure</b>
-  - [How to Create a Virtual Machine in Microsoft Azure](https://github.com/NoelMcInnes/create-vm)
+  - [Creating a New Virtual Machine in Azure and Accessing it Through Remote Desktop](https://github.com/NoelMcInnes/create-vm)
 
 
 
